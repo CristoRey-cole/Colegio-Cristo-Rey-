@@ -1,0 +1,239 @@
+[
+  {
+    "id": "pri-01",
+    "titulo": "Exploradores de Ometepe",
+    "subtitulo": "Reto interdisciplinario por la isla y sus volcanes",
+    "nivelVisual": "primaria",
+    "grado": "primaria_baja",
+    "duracionEstimadaMin": 4,
+    "iconoEmoji": "🌋",
+    "colorAcento": "#2563EB",
+    "retos": [
+      {
+        "id": "pri-01-r1",
+        "materia": "ciencias",
+        "grado": "primaria_baja",
+        "tipo": "QuizVisual",
+        "pregunta": "Ometepe tiene dos volcanes dentro del Lago Cocibolca. ¿Qué es una isla?",
+        "instruccion": "Selecciona la definición correcta",
+        "ilustracionEmoji": "🏝️",
+        "opciones": [
+          { "id": "a", "texto": "Porción de tierra rodeada de agua", "emoji": "🏝️" },
+          { "id": "b", "texto": "Un río que baja de la montaña", "emoji": "🏞️" },
+          { "id": "c", "texto": "Una nube cargada de lluvia", "emoji": "🌧️" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Exacto! Ometepe es una de las islas volcánicas más grandes en agua dulce."
+      },
+      {
+        "id": "pri-01-r2",
+        "materia": "matematicas",
+        "grado": "primaria_baja",
+        "tipo": "QuizVisual",
+        "pregunta": "En la excursión escolar hacia Granada subieron 14 niñas y 8 niños al bus. ¿Cuántos estudiantes van en total?",
+        "instruccion": "Resuelve la suma mentalmente",
+        "ilustracionEmoji": "🚌",
+        "opciones": [
+          { "id": "a", "texto": "20 estudiantes", "emoji": "🔢" },
+          { "id": "b", "texto": "22 estudiantes", "emoji": "🎒" },
+          { "id": "c", "texto": "24 estudiantes", "emoji": "🚌" }
+        ],
+        "respuestaCorrectaId": "b",
+        "explicacionBreve": "¡Muy bien! 14 + 8 = 22 estudiantes."
+      },
+      {
+        "id": "pri-01-r3",
+        "materia": "lengua",
+        "grado": "primaria_baja",
+        "tipo": "ConstructorPalabras",
+        "pregunta": "Ordena las sílabas para formar el nombre del ave nacional de Nicaragua:",
+        "instruccion": "Toca las sílabas en el orden correcto",
+        "ilustracionEmoji": "🪶",
+        "pista": "Empieza con GUAR",
+        "palabraObjetivo": "GUARDABARRANCO",
+        "modo": "silabas",
+        "fichas": ["BA", "GUAR", "CO", "DA", "RRAN"],
+        "respuestaSecuencia": ["GUAR", "DA", "BA", "RRAN", "CO"],
+        "explicacionBreve": "¡Excelente! GUAR-DA-BA-RRAN-CO tiene 5 sílabas."
+      },
+      {
+        "id": "pri-01-r4",
+        "materia": "historia",
+        "grado": "primaria_baja",
+        "tipo": "QuizVisual",
+        "pregunta": "¿Qué gran poeta nicaragüense es recordado mundialmente como el Príncipe de las Letras Castellanas?",
+        "instruccion": "Elige al autor correcto",
+        "ilustracionEmoji": "✍️",
+        "opciones": [
+          { "id": "a", "texto": "Rubén Darío", "emoji": "📖" },
+          { "id": "b", "texto": "Cristóbal Colón", "emoji": "⛵" },
+          { "id": "c", "texto": "Galileo Galilei", "emoji": "🔭" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Así es! Rubén Darío nació en Metapa (hoy Ciudad Darío) en 1867."
+      },
+      {
+        "id": "pri-01-r5",
+        "materia": "sociologia",
+        "grado": "primaria_baja",
+        "tipo": "EmparejarPares",
+        "pregunta": "Conecta cada valor ciudadano con su acción en el aula",
+        "instruccion": "Empareja valor y buena práctica",
+        "pares": [
+          {
+            "id": "p1",
+            "izquierda": "Respeto",
+            "izquierdaEmoji": "🤝",
+            "derecha": "Escuchar con atención",
+            "derechaEmoji": "👂"
+          },
+          {
+            "id": "p2",
+            "izquierda": "Solidaridad",
+            "izquierdaEmoji": "💛",
+            "derecha": "Compartir materiales",
+            "derechaEmoji": "✏️"
+          },
+          {
+            "id": "p3",
+            "izquierda": "Cuidado ambiental",
+            "izquierdaEmoji": "🌱",
+            "derecha": "Separar residuos",
+            "derechaEmoji": "♻️"
+          }
+        ],
+        "explicacionBreve": "¡Gran trabajo! La convivencia escolar empieza con pequeños hábitos."
+      }
+    ]
+  },
+  {
+    "id": "pri-02",
+    "titulo": "Guardianes de Historia y Ciencia",
+    "subtitulo": "Desafío avanzado de cálculo, historia y cultura nicaragüense",
+    "nivelVisual": "primaria",
+    "grado": "primaria_alta",
+    "duracionEstimadaMin": 4,
+    "iconoEmoji": "🧭",
+    "colorAcento": "#7C3AED",
+    "retos": [
+      {
+        "id": "pri-02-r1",
+        "materia": "historia",
+        "grado": "primaria_alta",
+        "tipo": "QuizVisual",
+        "pregunta": "¿En qué fecha histórica proclamó Centroamérica, incluida Nicaragua, su Independencia?",
+        "instruccion": "Selecciona la fecha correcta",
+        "ilustracionEmoji": "📜",
+        "opciones": [
+          { "id": "a", "texto": "15 de septiembre de 1821", "emoji": "🇳🇮" },
+          { "id": "b", "texto": "12 de octubre de 1492", "emoji": "⛵" },
+          { "id": "c", "texto": "20 de julio de 1969", "emoji": "🌕" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Correcto! El 15 de septiembre de 1821 se firmó el Acta de Independencia."
+      },
+      {
+        "id": "pri-02-r2",
+        "materia": "matematicas",
+        "grado": "primaria_alta",
+        "tipo": "EmparejarPares",
+        "pregunta": "Conecta cada operación matemática con su resultado exacto",
+        "instruccion": "Calcula y une cada operación con su respuesta",
+        "pares": [
+          {
+            "id": "p1",
+            "izquierda": "6 × 7",
+            "izquierdaEmoji": "✖️",
+            "derecha": "42",
+            "derechaEmoji": "🎯"
+          },
+          {
+            "id": "p2",
+            "izquierda": "81 ÷ 9",
+            "izquierdaEmoji": "➗",
+            "derecha": "9",
+            "derechaEmoji": "🔢"
+          },
+          {
+            "id": "p3",
+            "izquierda": "35 + 27",
+            "izquierdaEmoji": "➕",
+            "derecha": "62",
+            "derechaEmoji": "✨"
+          },
+          {
+            "id": "p4",
+            "izquierda": "100 - 36",
+            "izquierdaEmoji": "➖",
+            "derecha": "64",
+            "derechaEmoji": "⭐"
+          }
+        ],
+        "explicacionBreve": "¡Precisión total en cálculo mental!"
+      },
+      {
+        "id": "pri-02-r3",
+        "materia": "ciencias",
+        "grado": "primaria_alta",
+        "tipo": "QuizVisual",
+        "pregunta": "Los bosques como Bosawás producen oxígeno vital. ¿Qué gas absorben las plantas durante la fotosíntesis?",
+        "instruccion": "Elige la respuesta científica correcta",
+        "ilustracionEmoji": "🌿",
+        "opciones": [
+          { "id": "a", "texto": "Dióxido de carbono (CO₂)", "emoji": "🍃" },
+          { "id": "b", "texto": "Gas helio", "emoji": "🎈" },
+          { "id": "c", "texto": "Vapor metálico", "emoji": "⚙️" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Muy bien! Las plantas capturan CO₂ y liberan oxígeno gracias a la luz solar."
+      },
+      {
+        "id": "pri-02-r4",
+        "materia": "lengua",
+        "grado": "primaria_alta",
+        "tipo": "ConstructorPalabras",
+        "pregunta": "Forma el nombre de la figura literaria que compara dos ideas sin usar la palabra 'como':",
+        "instruccion": "Ordena las sílabas correctamente",
+        "ilustracionEmoji": "📖",
+        "pista": "Ej. 'Tus ojos son dos luceros' — empieza con ME",
+        "palabraObjetivo": "METÁFORA",
+        "modo": "silabas",
+        "fichas": ["FO", "ME", "RA", "TÁ"],
+        "respuestaSecuencia": ["ME", "TÁ", "FO", "RA"],
+        "explicacionBreve": "¡Excelente! La metáfora es un recurso clave en la poesía de Rubén Darío."
+      },
+      {
+        "id": "pri-02-r5",
+        "materia": "sociologia",
+        "grado": "primaria_alta",
+        "tipo": "EmparejarPares",
+        "pregunta": "Relaciona cada lugar de Nicaragua con su rasgo cultural o geográfico",
+        "instruccion": "Une cada región con su característica",
+        "pares": [
+          {
+            "id": "p1",
+            "izquierda": "Granada",
+            "izquierdaEmoji": "🏛️",
+            "derecha": "Ciudad colonial e Isletas",
+            "derechaEmoji": "⛵"
+          },
+          {
+            "id": "p2",
+            "izquierda": "Masaya",
+            "izquierdaEmoji": "🌋",
+            "derecha": "Artesanías y volcán activo",
+            "derechaEmoji": "🏺"
+          },
+          {
+            "id": "p3",
+            "izquierda": "Costa Caribe",
+            "izquierdaEmoji": "🌊",
+            "derecha": "Cultura multilingüe y Palo de Mayo",
+            "derechaEmoji": "🥁"
+          }
+        ],
+        "explicacionBreve": "¡Fantástico! Nicaragua destaca por su diversidad natural y cultural."
+      }
+    ]
+  }
+]

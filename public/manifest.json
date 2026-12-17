@@ -1,0 +1,24 @@
+{
+  "short_name": "NicaEdu",
+  "name": "NicaEdu - Microaprendizaje Interdisciplinario",
+  "description": "Juego educativo multiplataforma de microaprendizaje para preescolar y primaria en Nicaragua",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2563EB",
+  "background_color": "#F4F8FD",
+  "lang": "es-NI"
+}

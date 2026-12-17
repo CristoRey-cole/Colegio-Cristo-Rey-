@@ -1,0 +1,184 @@
+[
+  {
+    "id": "pre-01",
+    "titulo": "Bosque del Guardabarranco",
+    "subtitulo": "Naturaleza, números y valores en el patio",
+    "nivelVisual": "preescolar",
+    "grado": "preescolar",
+    "duracionEstimadaMin": 3,
+    "iconoEmoji": "🐦",
+    "colorAcento": "#16A34A",
+    "retos": [
+      {
+        "id": "pre-01-r1",
+        "materia": "ciencias",
+        "grado": "preescolar",
+        "tipo": "QuizVisual",
+        "pregunta": "¿Qué necesita nuestro amigo el guardabarranco para calmar su sed?",
+        "instruccion": "Toca la respuesta correcta",
+        "ilustracionEmoji": "🐦",
+        "opciones": [
+          { "id": "a", "texto": "Agua fresca", "emoji": "💧" },
+          { "id": "b", "texto": "Piedras duras", "emoji": "🪨" },
+          { "id": "c", "texto": "Zapatos rojos", "emoji": "👟" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Muy bien! Las aves y todos los seres vivos necesitan agua limpia."
+      },
+      {
+        "id": "pre-01-r2",
+        "materia": "matematicas",
+        "grado": "preescolar",
+        "tipo": "QuizVisual",
+        "pregunta": "Sofía tenía 2 mangos dulces y su abuelita le regaló 1 mango más. ¿Cuántos tiene ahora?",
+        "instruccion": "Cuenta y elige el grupo correcto",
+        "ilustracionEmoji": "🥭",
+        "opciones": [
+          { "id": "a", "texto": "1 mango", "emoji": "🥭" },
+          { "id": "b", "texto": "3 mangos", "emoji": "🥭🥭🥭" },
+          { "id": "c", "texto": "5 mangos", "emoji": "🖐️" }
+        ],
+        "respuestaCorrectaId": "b",
+        "explicacionBreve": "¡Exacto! 2 mangos más 1 mango son 3 mangos."
+      },
+      {
+        "id": "pre-01-r3",
+        "materia": "lengua",
+        "grado": "preescolar",
+        "tipo": "ConstructorPalabras",
+        "pregunta": "Forma el nombre de la flor del jardín: FLOR",
+        "instruccion": "Toca las letras en orden",
+        "ilustracionEmoji": "🌸",
+        "pista": "Empieza con F",
+        "palabraObjetivo": "FLOR",
+        "modo": "letras",
+        "fichas": ["O", "R", "F", "L"],
+        "respuestaSecuencia": ["F", "L", "O", "R"],
+        "explicacionBreve": "¡Excelente! Formaste la palabra FLOR."
+      },
+      {
+        "id": "pre-01-r4",
+        "materia": "sociologia",
+        "grado": "preescolar",
+        "tipo": "EmparejarPares",
+        "pregunta": "Une cada lugar de nuestra comunidad con lo que hacemos ahí",
+        "instruccion": "Toca un cuadro de la izquierda y luego su pareja",
+        "pares": [
+          {
+            "id": "p1",
+            "izquierda": "Escuela",
+            "izquierdaEmoji": "🏫",
+            "derecha": "Aprender",
+            "derechaEmoji": "📚"
+          },
+          {
+            "id": "p2",
+            "izquierda": "Parque",
+            "izquierdaEmoji": "🌳",
+            "derecha": "Jugar",
+            "derechaEmoji": "⚽"
+          },
+          {
+            "id": "p3",
+            "izquierda": "Casa",
+            "izquierdaEmoji": "🏠",
+            "derecha": "Familia",
+            "derechaEmoji": "❤️"
+          }
+        ],
+        "explicacionBreve": "¡Qué bien! Cuidamos nuestra escuela, el parque y el hogar."
+      }
+    ]
+  },
+  {
+    "id": "pre-02",
+    "titulo": "Paseo por el Gran Lago",
+    "subtitulo": "Frutas, agua viva y símbolos de nuestra tierra",
+    "nivelVisual": "preescolar",
+    "grado": "preescolar",
+    "duracionEstimadaMin": 3,
+    "iconoEmoji": "⛵",
+    "colorAcento": "#0EA5E9",
+    "retos": [
+      {
+        "id": "pre-02-r1",
+        "materia": "matematicas",
+        "grado": "preescolar",
+        "tipo": "EmparejarPares",
+        "pregunta": "Une cada número con la cantidad correcta de frutas",
+        "instruccion": "Conecta el número con sus frutas",
+        "pares": [
+          {
+            "id": "p1",
+            "izquierda": "2",
+            "izquierdaEmoji": "2️⃣",
+            "derecha": "2 bananos",
+            "derechaEmoji": "🍌🍌"
+          },
+          {
+            "id": "p2",
+            "izquierda": "3",
+            "izquierdaEmoji": "3️⃣",
+            "derecha": "3 piñas",
+            "derechaEmoji": "🍍🍍🍍"
+          },
+          {
+            "id": "p3",
+            "izquierda": "4",
+            "izquierdaEmoji": "4️⃣",
+            "derecha": "4 naranjas",
+            "derechaEmoji": "🍊🍊🍊🍊"
+          }
+        ],
+        "explicacionBreve": "¡Genial! Contaste del 2 al 4 sin equivocarte."
+      },
+      {
+        "id": "pre-02-r2",
+        "materia": "ciencias",
+        "grado": "preescolar",
+        "tipo": "QuizVisual",
+        "pregunta": "En el Lago Cocibolca viven muchos peces alegres. ¿Dónde nadan los peces?",
+        "instruccion": "Elige la imagen correcta",
+        "ilustracionEmoji": "🐟",
+        "opciones": [
+          { "id": "a", "texto": "En el agua", "emoji": "🌊" },
+          { "id": "b", "texto": "En las nubes", "emoji": "☁️" },
+          { "id": "c", "texto": "En una cama", "emoji": "🛏️" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Correcto! Los peces respiran y nadan en el agua."
+      },
+      {
+        "id": "pre-02-r3",
+        "materia": "historia",
+        "grado": "preescolar",
+        "tipo": "QuizVisual",
+        "pregunta": "En septiembre celebramos a nuestro país. ¿Cuál es nuestra bandera azul y blanco?",
+        "instruccion": "Toca nuestra bandera",
+        "ilustracionEmoji": "🎉",
+        "opciones": [
+          { "id": "a", "texto": "Bandera de Nicaragua", "emoji": "🇳🇮" },
+          { "id": "b", "texto": "Una pelota", "emoji": "⚽" },
+          { "id": "c", "texto": "Un tambor", "emoji": "🥁" }
+        ],
+        "respuestaCorrectaId": "a",
+        "explicacionBreve": "¡Bravo! La bandera azul y blanco representa a Nicaragua."
+      },
+      {
+        "id": "pre-02-r4",
+        "materia": "lengua",
+        "grado": "preescolar",
+        "tipo": "ConstructorPalabras",
+        "pregunta": "Ordena las sílabas para formar la palabra: LAGO",
+        "instruccion": "Toca primero LA y después GO",
+        "ilustracionEmoji": "🌊",
+        "pista": "Suena como LA - GO",
+        "palabraObjetivo": "LAGO",
+        "modo": "silabas",
+        "fichas": ["GO", "LA"],
+        "respuestaSecuencia": ["LA", "GO"],
+        "explicacionBreve": "¡Súper! Formaste la palabra LAGO."
+      }
+    ]
+  }
+]

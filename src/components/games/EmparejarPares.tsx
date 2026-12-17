@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   Animated,
   Pressable,
@@ -54,21 +54,12 @@ export const EmparejarPares: React.FC<EmparejarParesProps> = ({
   } | null>(null);
 
   const tapLockRef = useRef(false);
-  const shakeAnim = useRef(new Animated.Value(0)).current;
+  const [shakeAnim] = useState(() => new Animated.Value(0));
 
   const rightColumn = useMemo(
     () => deterministicShuffle(challenge.pares),
     [challenge.pares]
   );
-
-  useEffect(() => {
-    setSelectedLeftId(null);
-    setMatchedIds([]);
-    setErrorCount(0);
-    setLastMismatch(null);
-    tapLockRef.current = false;
-    shakeAnim.setValue(0);
-  }, [challenge.id, shakeAnim]);
 
   const triggerShake = () => {
     shakeAnim.setValue(0);

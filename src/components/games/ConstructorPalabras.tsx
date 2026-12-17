@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   Animated,
   Pressable,
@@ -37,15 +37,7 @@ export const ConstructorPalabras: React.FC<ConstructorPalabrasProps> = ({
   const [status, setStatus] = useState<'playing' | 'retry' | 'success'>('playing');
 
   const tapLockRef = useRef(false);
-  const shakeAnim = useRef(new Animated.Value(0)).current;
-
-  useEffect(() => {
-    setSelectedIndices([]);
-    setAttempts(0);
-    setStatus('playing');
-    tapLockRef.current = false;
-    shakeAnim.setValue(0);
-  }, [challenge.id, shakeAnim]);
+  const [shakeAnim] = useState(() => new Animated.Value(0));
 
   const triggerShake = () => {
     shakeAnim.setValue(0);

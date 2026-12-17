@@ -6,5 +6,5 @@ export default function MissionRoute() {
   const { id } = useLocalSearchParams<{ id?: string | string[] }>();
   const missionId = Array.isArray(id) ? id[0] : id ?? '';
 
-  return <MissionPlayScreen missionId={missionId} />;
+  return <MissionPlayScreen key={missionId} missionId={missionId} />;
 }

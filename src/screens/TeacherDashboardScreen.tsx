@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useState } from 'react';
 import {
   Modal,
   Pressable,
@@ -32,22 +32,22 @@ export const TeacherDashboardScreen: React.FC = () => {
   const [selectedId, setSelectedId] = useState<string>(LIVE_STUDENT_ID);
   const [resetModalVisible, setResetModalVisible] = useState(false);
 
-  const loadStudents = useCallback(async () => {
-    const list = await storageService.getStudents();
-    setStudents(list);
-    setSelectedId((prev) =>
-      list.some((s) => s.id === prev) ? prev : list[0]?.id ?? LIVE_STUDENT_ID
-    );
-  }, []);
-
-  useEffect(() => {
-    void loadStudents();
-  }, [loadStudents]);
-
   useFocusEffect(
     useCallback(() => {
-      void loadStudents();
-    }, [loadStudents])
+      let active = true;
+      (async () => {
+        const list = await storageService.getStudents();
+        if (!active) return;
+        setStudents(list);
+        setSelectedId((prev) =>
+          list.some((s) => s.id === prev) ? prev : list[0]?.id ?? LIVE_STUDENT_ID
+        );
+      })();
+
+      return () => {
+        active = false;
+      };
+    }, [])
   );
 
   const selectedStudent =

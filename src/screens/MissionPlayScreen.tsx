@@ -42,15 +42,12 @@ export const MissionPlayScreen: React.FC<MissionPlayScreenProps> = ({
   const [completedResult, setCompletedResult] =
     useState<MissionResult | null>(null);
 
-  const startedAtRef = useRef<number>(Date.now());
+  const startedAtRef = useRef<number | null>(null);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
 
   useEffect(() => {
-    setCurrentIndex(0);
-    setRecords([]);
-    setCompletedResult(null);
     startedAtRef.current = Date.now();
-  }, [missionId]);
+  }, []);
 
   if (!mission) {
     return (
@@ -103,7 +100,9 @@ export const MissionPlayScreen: React.FC<MissionPlayScreenProps> = ({
     } else {
       const elapsedSec = Math.max(
         10,
-        Math.round((Date.now() - startedAtRef.current) / 1000)
+        Math.round(
+          (Date.now() - (startedAtRef.current ?? Date.now())) / 1000
+        )
       );
       const result = buildMissionResult(mission, updatedRecords, elapsedSec);
       await storageService.saveLiveMissionResult(
@@ -168,6 +167,7 @@ export const MissionPlayScreen: React.FC<MissionPlayScreenProps> = ({
       >
         {currentChallenge.tipo === 'QuizVisual' && (
           <QuizVisual
+            key={currentChallenge.id}
             challenge={currentChallenge}
             nivel={mission.nivelVisual}
             onSolved={handleSolvedChallenge}
@@ -176,6 +176,7 @@ export const MissionPlayScreen: React.FC<MissionPlayScreenProps> = ({
 
         {currentChallenge.tipo === 'EmparejarPares' && (
           <EmparejarPares
+            key={currentChallenge.id}
             challenge={currentChallenge}
             nivel={mission.nivelVisual}
             onSolved={handleSolvedChallenge}
@@ -184,6 +185,7 @@ export const MissionPlayScreen: React.FC<MissionPlayScreenProps> = ({
 
         {currentChallenge.tipo === 'ConstructorPalabras' && (
           <ConstructorPalabras
+            key={currentChallenge.id}
             challenge={currentChallenge}
             nivel={mission.nivelVisual}
             onSolved={handleSolvedChallenge}

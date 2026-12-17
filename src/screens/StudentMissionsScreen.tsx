@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useRef, useState } from 'react';
 import {
   Pressable,
   ScrollView,
@@ -31,31 +31,31 @@ export const StudentMissionsScreen: React.FC = () => {
 
   const tapLockRef = useRef(false);
 
-  const loadState = useCallback(async () => {
-    const [savedNivel, students] = await Promise.all([
-      storageService.getSelectedNivel(),
-      storageService.getStudents(),
-    ]);
-    setNivel(savedNivel);
-
-    const live = students.find((s) => s.id === LIVE_STUDENT_ID);
-    const map: Record<string, MissionResult> = {};
-    if (live) {
-      for (const m of live.misionesCompletadas) {
-        map[m.missionId] = m;
-      }
-    }
-    setCompletedMap(map);
-  }, []);
-
-  useEffect(() => {
-    void loadState();
-  }, [loadState]);
-
   useFocusEffect(
     useCallback(() => {
-      void loadState();
-    }, [loadState])
+      let active = true;
+      (async () => {
+        const [savedNivel, students] = await Promise.all([
+          storageService.getSelectedNivel(),
+          storageService.getStudents(),
+        ]);
+        if (!active) return;
+
+        setNivel(savedNivel);
+        const live = students.find((s) => s.id === LIVE_STUDENT_ID);
+        const map: Record<string, MissionResult> = {};
+        if (live) {
+          for (const m of live.misionesCompletadas) {
+            map[m.missionId] = m;
+          }
+        }
+        setCompletedMap(map);
+      })();
+
+      return () => {
+        active = false;
+      };
+    }, [])
   );
 
   const handleSwitchNivel = (nextNivel: NivelVisual) => {

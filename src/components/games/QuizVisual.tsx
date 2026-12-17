@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   Animated,
   Pressable,
@@ -34,16 +34,7 @@ export const QuizVisual: React.FC<QuizVisualProps> = ({
   const [feedback, setFeedback] = useState<'none' | 'retry' | 'success'>('none');
 
   const tapLockRef = useRef(false);
-  const shakeAnim = useRef(new Animated.Value(0)).current;
-
-  useEffect(() => {
-    setAttempts(0);
-    setWrongIds([]);
-    setSolved(false);
-    setFeedback('none');
-    tapLockRef.current = false;
-    shakeAnim.setValue(0);
-  }, [challenge.id, shakeAnim]);
+  const [shakeAnim] = useState(() => new Animated.Value(0));
 
   const triggerShake = () => {
     shakeAnim.setValue(0);

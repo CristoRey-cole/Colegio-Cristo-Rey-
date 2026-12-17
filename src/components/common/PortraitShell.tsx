@@ -8,6 +8,9 @@ interface PortraitShellProps {
   children: React.ReactNode;
 }
 
+const webFullHeight =
+  Platform.OS === 'web' ? ('100vh' as unknown as number) : '100%';
+
 export const PortraitShell: React.FC<PortraitShellProps> = ({ children }) => {
   const handleFirstInteraction = () => {
     soundService.unlock();
@@ -29,6 +32,8 @@ export const PortraitShell: React.FC<PortraitShellProps> = ({ children }) => {
 const styles = StyleSheet.create({
   outerBackdrop: {
     flex: 1,
+    width: '100%',
+    minHeight: webFullHeight,
     backgroundColor:
       Platform.OS === 'web' ? COLORS.desktopBackdrop : COLORS.background,
     alignItems: 'center',
@@ -38,6 +43,7 @@ const styles = StyleSheet.create({
     flex: 1,
     width: '100%',
     maxWidth: 480,
+    minHeight: webFullHeight,
     backgroundColor: COLORS.background,
     overflow: 'hidden',
     ...(Platform.OS === 'web'

@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Platform } from 'react-native';
+import { Platform, ViewStyle } from 'react-native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import * as ScreenOrientation from 'expo-screen-orientation';
@@ -12,6 +12,12 @@ import { PortraitShell } from '../components/common/PortraitShell';
 SplashScreen.preventAutoHideAsync().catch(() => {
   // Evita rechazos no manejados si el entorno web no usa splash nativo
 });
+
+const rootProviderStyle: ViewStyle = {
+  flex: 1,
+  width: '100%',
+  minHeight: Platform.OS === 'web' ? ('100vh' as unknown as number) : '100%',
+};
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
@@ -36,12 +42,8 @@ export default function RootLayout() {
     }
   }, [fontsLoaded, fontError]);
 
-  if (!fontsLoaded && !fontError) {
-    return null;
-  }
-
   return (
-    <SafeAreaProvider>
+    <SafeAreaProvider style={rootProviderStyle}>
       <PortraitShell>
         <StatusBar style="dark" />
         <Stack

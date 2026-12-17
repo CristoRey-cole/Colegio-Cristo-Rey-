@@ -1,4 +1,4 @@
-name: Deploy NicaEdu to GitHub Pages
+name: Deploy Cristo Rey to GitHub Pages
 
 on:
   push:

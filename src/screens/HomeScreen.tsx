@@ -99,7 +99,7 @@ export const HomeScreen: React.FC = () => {
             <Text style={styles.logoEmoji}>🦜</Text>
           </View>
           <View style={styles.heroTitles}>
-            <Text style={styles.appName}>NicaEdu</Text>
+            <Text style={styles.appName}>Cristo Rey</Text>
             <Text style={styles.appTagline}>
               Microaprendizaje interdisciplinario
             </Text>

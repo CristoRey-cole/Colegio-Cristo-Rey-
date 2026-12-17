@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "NicaEdu",
-    "slug": "nicaedu",
-    "scheme": "nicaedu",
+    "name": "Cristo Rey",
+    "slug": "cristo-rey",
+    "scheme": "cristorey",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
